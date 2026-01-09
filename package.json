@@ -1,0 +1,30 @@
+{
+  "name": "netlify-decap_test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RHH0/Netlify-Decap_Test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/RHH0/Netlify-Decap_Test/issues"
+  },
+  "homepage": "https://github.com/RHH0/Netlify-Decap_Test#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "@11ty/eleventy-img": "^6.0.4",
+    "yaml": "^2.8.2"
+  },
+  "dependencies": {
+    "decap-cms-app": "^3.10.0"
+  }
+}

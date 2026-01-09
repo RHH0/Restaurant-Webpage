@@ -1,0 +1,122 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: "assets/images"
+public_folder: "/assets/images"
+
+collections:
+  - label: "Settings"
+    name: global
+    files:
+    - label: "Site Information"      
+      name: site
+      file: "_data/site.yml"
+      fields: 
+        - {label: "site name", name: site_name, widget: string}
+        - {label: "logo image", name: logo_img, widget: image}
+    - label: "Opening Time and Contact"
+      name: shop_info
+      file: "_data/setting.yml"
+      fields:
+        - label: "Opening Time"
+          name: opening_time
+          widget: object
+          fields:
+            - label: "Monday"
+              name: monday
+              widget: object
+              fields:
+                - {label: "Is Open?", name: is_open, widget: boolean}
+                - {label: "From", name: open, widget: datetime, time_format: "h:mm A", date_format: false}
+                - {label: "To", name: close, widget: datetime, time_format: "h:mm A", date_format: false}
+            - label: "Tuesday"
+              name: tuesday
+              widget: object
+              fields:
+                - {label: "Is Open?", name: is_open, widget: boolean}
+                - {label: "From", name: open, widget: datetime, time_format: "h:mm A", date_format: false}
+                - {label: "To", name: close, widget: datetime, time_format: "h:mm A", date_format: false}
+            - label: "Wednesday"
+              name: wednesday
+              widget: object
+              fields:
+                - {label: "Is Open?", name: is_open, widget: boolean}
+                - {label: "From", name: open, widget: datetime, time_format: "h:mm A", date_format: false}
+                - {label: "To", name: close, widget: datetime, time_format: "h:mm A", date_format: false}
+            - label: "Thursday"
+              name: thursday
+              widget: object
+              fields:
+                - {label: "Is Open?", name: is_open, widget: boolean}
+                - {label: "From", name: open, widget: datetime, time_format: "h:mm A", date_format: false}
+                - {label: "To", name: close, widget: datetime, time_format: "h:mm A", date_format: false}
+            - label: "Friday"
+              name: friday
+              widget: object
+              fields:
+                - {label: "Is Open?", name: is_open, widget: boolean}
+                - {label: "From", name: open, widget: datetime, time_format: "h:mm A", date_format: false}
+                - {label: "To", name: close, widget: datetime, time_format: "h:mm A", date_format: false}
+            - label: "Saturday"
+              name: saturday
+              widget: object
+              fields:
+                - {label: "Is Open?", name: is_open, widget: boolean}
+                - {label: "From", name: open, widget: datetime, time_format: "h:mm A", date_format: false}
+                - {label: "To", name: close, widget: datetime, time_format: "h:mm A", date_format: false}
+            - label: "Sunday"
+              name: sunday
+              widget: object
+              fields:
+                - {label: "Is Open?", name: is_open, widget: boolean}
+                - {label: "From", name: open, widget: datetime, time_format: "h:mm A", date_format: false}
+                - {label: "To", name: close, widget: datetime, time_format: "h:mm A", date_format: false}
+        - label: "Contact"
+          name: contact
+          widget: object
+          fields:
+            - {label: "Phone", name: phone, widget: number}
+            - {label: "Email", name: email, widget: string}
+            - {label: "Address", name: address, widget: string}
+    - label: "pages texts and images"
+      name: sections
+      file: "_data/sections.yml"
+      fields: 
+        - label: "Hero (Welcome Section)"
+          name: hero
+          widget: object
+          fields:
+            - {label: "Hero Image", name: image, widget: image}
+        - label: "image gallery"
+          name: img_gallery
+          widget: object
+          fields:
+            label: "images"
+            name: images
+            widget: list
+            fields:
+              - {label: "Image Title", name: title, widget: string}
+              - {label: "Image", name: image, widget: image}
+        - label: "Google Map"
+          name: google_map
+          widget: object
+          fields:
+            - {label: "Google Map Iframe source", name: iframe_src, widget: string}
+        - label: "Menu"
+          name: menu
+          widget: object
+          fields:
+            - {label: "The caption below an menu image (Can be)", name: attributes, widget: string}
+            - label: "Desktop Menu Images"
+              name: desktop_images
+              widget: list
+              fields:
+                - {label: "Image Title", name: title, widget: string}
+                - {label: "Image", name: image, widget: image}
+            - label: "Mobile Menu Images"
+              name: mobile_images
+              widget: list
+              fields:
+                - {label: "Image Title", name: title, widget: string}
+                - {label: "Image", name: image, widget: image}
+            

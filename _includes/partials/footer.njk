@@ -1,0 +1,24 @@
+<footer>
+    <section class="footer__opening-time">
+        <h3>Opening Times</h3>
+        {% set days = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"] %}
+        <dl>
+        {% for day in days %}
+            {% set info = setting.opening_time[day] %}
+            <dt>{{ day | capitalize }}</dt>
+            <dd>
+            {{ (info.open ~ " - " ~ info.close) if info.is_open else "Closed" }}
+            </dd>
+        {% endfor %}
+        </dl>
+      
+    </section>
+    <section class="footer__contact">
+        <h3>Contact Us</h3>
+        <address>
+            <p>Email: <a href="mailto:{{ setting.contact.email }}">{{ setting.contact.email }}</a></p>
+            <p>Phone: <a href="tel:{{ setting.contact.phone }}">{{ setting.contact.phone }}</a></p>
+            <p>Address: {{ setting.contact.address }}</p>
+        </address>
+    </section>
+</footer>

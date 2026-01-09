@@ -1,0 +1,33 @@
+opening_time: 
+    monday: 
+        is_open: true
+        open: "8:00 AM"
+        close: "6:00 PM"
+    tuesday: 
+        is_open: true
+        open: "8:00 AM"
+        close: "6:00 PM"
+    wednesday: 
+        is_open: true
+        open: "8:00 AM"
+        close: "6:00 PM"
+    thursday: 
+        is_open: true
+        open: "8:00 AM"
+        close: "6:00 PM"
+    friday: 
+        is_open: true
+        open: "8:00 AM"
+        close: "6:00 PM"
+    saturday: 
+        is_open: true
+        open: "12:00 AM"
+        close: "6:00 PM"
+    sunday: 
+        is_open: true
+        open: "12:00 AM"
+        close: "6:00 PM"
+contact:
+    phone: "1234567890"
+    email: "contact@example.com"
+    address: "123 Main Street, City, Country"

@@ -1,0 +1,11 @@
+<section class="img-gallery">
+    <h2>Our Drinks and Foods</h2>
+    <div class="img-gallery__grid">
+        {% for item in sections.img_gallery.images %}
+        <figure class="img-gallery__item">
+            <figcaption>{{ item.title }}</figcaption>
+            {% image item.image, item.title, "img-gallery__img" %}          
+        </figure>
+        {% endfor %}
+    </div>
+</section>
