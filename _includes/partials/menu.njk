@@ -1,8 +1,8 @@
 <section class="menu">
-    <h2>Our Menu</h2>
+    <h1>Our Menu</h1>
     <div class="mobile-only">
         {% for item in sections.menu.mobile_images %}
-            <h3>{{item.title}}</h3>
+            <h2>{{item.title}}</h2>
             <figure class="menu__item">
                  {% image item.image, item.title, "menu__img" %}
                 <figcaption>{{sections.menu.attributes}}</figcaption>
@@ -12,7 +12,7 @@
     </div>
     <div class="desktop-only">
         {% for item in sections.menu.desktop_images %}
-            <h3>{{item.title}}</h3>
+            <h2>{{item.title}}</h2>
             <figure class="menu__item">
                 {% image item.image, item.title, "menu__img" %}
                 <figcaption>{{sections.menu.attributes}}</figcaption>

@@ -78,7 +78,7 @@ collections:
             - {label: "Phone", name: phone, widget: number}
             - {label: "Email", name: email, widget: string}
             - {label: "Address", name: address, widget: string}
-    - label: "pages texts and images"
+    - label: "Pages Images and Google Map"
       name: sections
       file: "_data/sections.yml"
       fields: 
@@ -119,4 +119,16 @@ collections:
               fields:
                 - {label: "Image Title", name: title, widget: string}
                 - {label: "Image", name: image, widget: image}
+    - label: "Pages Text Content"
+      name: pages
+      files:
+        - label: "Hero (Welcome Section) Text"
+          name: hero_text
+          file: "_includes/partials/content/hero-text.md"
+          widget: markdown
+        - label: "About Us Text"
+          name: introduction_text
+          file: "_includes/partials/content/introduction.md"
+          widget: markdown
+  
             
