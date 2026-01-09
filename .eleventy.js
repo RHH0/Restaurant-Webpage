@@ -1,8 +1,14 @@
-import {parse} from "yaml"
+import { parse } from "yaml"
 import Image from "@11ty/eleventy-img";
 import { RenderPlugin } from "@11ty/eleventy";
+import MarkdownIt from "markdown-it";
 
 export default function(eleventyConfig){
+    const md = MarkdownIt({
+        html: true,
+        linkify: true,
+        breaks: true
+    })
     eleventyConfig.addPassthroughCopy("assets");
     eleventyConfig.addPassthroughCopy("admin");
     eleventyConfig.addPassthroughCopy("img");
@@ -23,7 +29,12 @@ export default function(eleventyConfig){
 				}
 			}
 		});
+    
 	});
+    eleventyConfig.addFilter("md", function(value){
+        if(!value) return "";
+        return md.render(value);
+    })
     eleventyConfig.addPlugin(RenderPlugin);
     return {
         dir: {

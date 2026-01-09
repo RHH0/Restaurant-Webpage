@@ -1,3 +1,3 @@
 <article class="introduction">
-    {% renderFile "_includes/partials/content/introduction.md" %}
+    {{ sections.about_us.content | md | safe }}
 </article>

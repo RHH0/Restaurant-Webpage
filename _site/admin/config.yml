@@ -87,16 +87,22 @@ collections:
           widget: object
           fields:
             - {label: "Hero Image", name: image, widget: image}
+            - {label: "Hero Content", name: content, widget: markdown}
+        - label: "About Us Section"
+          name: about_us
+          widget: object
+          fields:
+            - {label: "About Us Content", name: content, widget: markdown}
         - label: "image gallery"
           name: img_gallery
           widget: object
           fields:
-            label: "images"
-            name: images
-            widget: list
-            fields:
-              - {label: "Image Title", name: title, widget: string}
-              - {label: "Image", name: image, widget: image}
+            - label: "images"
+              name: images
+              widget: list
+              fields:
+                - {label: "Image Title", name: title, widget: string}
+                - {label: "Image", name: image, widget: image}
         - label: "Google Map"
           name: google_map
           widget: object
@@ -119,16 +125,4 @@ collections:
               fields:
                 - {label: "Image Title", name: title, widget: string}
                 - {label: "Image", name: image, widget: image}
-    - label: "Pages Text Content"
-      name: pages
-      files:
-        - label: "Hero (Welcome Section) Text"
-          name: hero_text
-          file: "_includes/partials/content/hero-text.md"
-          widget: markdown
-        - label: "About Us Text"
-          name: introduction_text
-          file: "_includes/partials/content/introduction.md"
-          widget: markdown
   
-            
