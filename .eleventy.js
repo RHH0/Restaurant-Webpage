@@ -38,7 +38,7 @@ export default function(eleventyConfig){
     eleventyConfig.addPlugin(RenderPlugin);
     return {
         dir: {
-        input: ".",
+        input: "src",
         includes: "_includes",
         data: "_data",
         output: "_site"

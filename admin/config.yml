@@ -14,7 +14,7 @@ collections:
       name: site
       file: "_data/site.yml"
       fields: 
-        - {label: "site name", name: name, widget: string}
+        - {label: "site name", name: site_name, widget: string}
         - {label: "logo image", name: logo_img, widget: image}
     - label: "Opening Time and Contact"
       name: shop_info
