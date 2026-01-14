@@ -25,6 +25,7 @@
     "yaml": "^2.8.2"
   },
   "dependencies": {
+    "@11ty/eleventy": "^3.0.0-alpha.1",
     "decap-cms-app": "^3.10.0"
   }
 }
