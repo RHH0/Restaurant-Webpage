@@ -12,13 +12,13 @@ collections:
     files:
     - label: "Site Information"      
       name: site
-      file: "/src/_data/site.yml"
+      file: "src/_data/site.yml"
       fields: 
         - {label: "site name", name: site_name, widget: string}
         - {label: "logo image", name: logo_img, widget: image}
     - label: "Opening Time and Contact"
       name: shop_info
-      file: "/src/_data/setting.yml"
+      file: "src/_data/setting.yml"
       fields:
         - label: "Opening Time"
           name: opening_time
@@ -82,7 +82,7 @@ collections:
             - {label: "Address", name: address, widget: string}
     - label: "Pages Images and Google Map"
       name: sections
-      file: "/src/_data/sections.yml"
+      file: "src/_data/sections.yml"
       fields: 
         - label: "Hero (Welcome Section)"
           name: hero
@@ -127,4 +127,3 @@ collections:
               fields:
                 - {label: "Image Title", name: title, widget: string}
                 - {label: "Image", name: image, widget: image}
-  
