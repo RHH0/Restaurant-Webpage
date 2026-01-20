@@ -2,6 +2,7 @@ import { parse } from "yaml"
 import Image from "@11ty/eleventy-img";
 import { RenderPlugin } from "@11ty/eleventy";
 import MarkdownIt from "markdown-it";
+import path from "path";
 
 export default function(eleventyConfig){
     const md = MarkdownIt({
@@ -10,10 +11,9 @@ export default function(eleventyConfig){
         breaks: true
     })
     eleventyConfig.addPassthroughCopy("assets");
-    eleventyConfig.addPassthroughCopy("admin");
-    eleventyConfig.addPassthroughCopy("img");
+    eleventyConfig.addPassthroughCopy("admin");    
     eleventyConfig.addDataExtension("yml", contents => parse(contents));
-    eleventyConfig.addShortcode("image", async function (src, alt, className = "", sizes = "", widths = [300, 600, 900]) {
+    eleventyConfig.addAsyncShortcode("image",  function (src, alt, className = "", sizes = "", widths = [300, 600, 900]) {
 		src = "." + src; // make path relative to root
         return Image(src, {
 			widths,
@@ -32,7 +32,8 @@ export default function(eleventyConfig){
     
 	});
     eleventyConfig.addShortcode("background", function(src, selector){
-        src = "." + src;
+        const __dirname = import.meta.dirname;
+        src = path.join(__dirname, src);
         let options = {
             widths: [600, 1200, 1800],
             formats: ["jpeg"]
@@ -50,6 +51,7 @@ export default function(eleventyConfig){
         return md.render(value);
     })
     eleventyConfig.addPlugin(RenderPlugin);
+    eleventyConfig.addPassthroughCopy("img");
     return {
         dir: {
         input: "src",
@@ -59,6 +61,5 @@ export default function(eleventyConfig){
         },
         htmlTemplateEngine: "njk",
         markdownTemplateEngine: "njk"
-    };
-    
+    };    
 };

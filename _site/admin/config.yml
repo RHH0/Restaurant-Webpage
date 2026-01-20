@@ -113,6 +113,8 @@ collections:
         - label: "Menu"
           name: menu
           widget: object
+          media_folder: "assets/images/menu"
+          public_folder: "/assets/images/menu"
           fields:
             - {label: "The caption below an menu image (Can be)", name: attributes, widget: string}
             - label: "Desktop Menu Images"
