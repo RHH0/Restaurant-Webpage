@@ -1,14 +1,13 @@
 hero:
   image: "/assets/images/hero-image.svg"
   content: |
-    # Welcome to Our Website
-    Your journey starts here
+    ## Fresh Flavors, Boldly Brewed.
+    Forget the boring stuff. We’re shaking up your routine with vibrant ingredients and unexpected pairings. Cold, bold, and made-to-order—find your new favorite flavor and start your day on a high note.
 about_us: 
-  content: |
-    # Welcome to Our Restaurant
-    We are a family-friendly restaurant serving delicious meals and drinks in a cozy atmosphere.
-    ## Our Story
-    Our story began in 1990 when our founders decided to bring their passion for food to the community. Over the years, we have grown and evolved, but our commitment to quality and customer satisfaction remains unchanged.
+  image: "/assets/images/introduction-image.jpg"
+  content: |    
+    ## From Our Kitchen to Your Table.
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris dapibus consectetur tortor vel pellentesque. Sed sodales nisl elit, a viverra magna congue id. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean auctor convallis nunc, id semper turpis hendrerit id. In non pellentesque libero, at porta elit. Suspendisse id rutrum leo. Vivamus lacinia odio non bibendum consectetur.
 img_gallery:
   images: 
     - title: "Drink 1"
@@ -19,7 +18,7 @@ img_gallery:
       image: "/assets/images/food1.jpg"
     - title: "Food 2"
       image: "/assets/images/food2.jpg"
-google_map:
+find_us:
   iframe_src: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2388.0653985541526!2d-0.543288922339583!3d53.234603972257155!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48785b3cc870552d%3A0xdee6503590301aeb!2z5p6X6IKv5Z-O5aCh!5e0!3m2!1szh-TW!2suk!4v1767578342598!5m2!1szh-TW!2suk"
 menu:
   attributes: "Menu designed by Freepik (www.freepik.com)"

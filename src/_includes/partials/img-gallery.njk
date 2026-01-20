@@ -1,11 +1,13 @@
-<section class="img-gallery">
+<section class="section-padding img-gallery">
     <h2>Our Drinks and Foods</h2>
     <div class="img-gallery__grid">
         {% for item in sections.img_gallery.images %}
-        <figure class="img-gallery__item">
+        <figure class="img-gallery__item card">            
+            {% image item.image, item.title, "img-gallery__img", "(max-width: 500px) 100vw, 200px" %}          
             <figcaption>{{ item.title }}</figcaption>
-            {% image item.image, item.title, "img-gallery__img" %}          
         </figure>
         {% endfor %}
     </div>
+    <button class="expand-button">More ↓</button>
+    <script src="/assets/js/img-gallery.js"></script>
 </section>

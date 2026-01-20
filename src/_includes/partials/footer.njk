@@ -4,11 +4,13 @@
         {% set days = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"] %}
         <dl>
         {% for day in days %}
-            {% set info = setting.opening_time[day] %}
-            <dt>{{ day | capitalize }}</dt>
-            <dd>
-            {{ (info.open ~ " - " ~ info.close) if info.is_open else "Closed" }}
-            </dd>
+            <div>
+                {% set info = setting.opening_time[day] %}
+                <dt>{{ day | capitalize }}</dt>
+                <dd>
+                {{ (info.open ~ " - " ~ info.close) if info.is_open else "Closed" }}
+                </dd>
+            </div>
         {% endfor %}
         </dl>
       

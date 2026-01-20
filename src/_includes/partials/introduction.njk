@@ -1,3 +1,6 @@
-<article class="introduction">
-    {{ sections.about_us.content | md | safe }}
+<article class="section-padding introduction">   
+    {% image sections.about_us.image, "introduction image", "introduction__image", "(max-width: 1024px) 30vw, 400px" %}   
+    <div>{{ sections.about_us.content | md | safe }} </div>
+    
+    
 </article>

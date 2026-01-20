@@ -3,70 +3,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Limelight&family=Notable&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Rampart+One&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sigmar+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <title>Order</title>
 </head>
 <body>
-    <header>
-    <img src= "/assets/images/logo.svg" alt="logo image">
-    <nav>
-        <ul>
-            <li><a href="/">Home</a></li>
-            <li><a href="/about-us">About Us</a></li>
-            <li><a href="/menu">Menu</a></li>
-            <li><a href="/order">Order</a></li>
-        </ul>
-    </nav>
+    <header>       
+    <h1 class="header__title">Order</h1>
+    <style>
+        h1 {background-image: url(/img/gxoKLhL83R-600.jpeg)}
+        @media (min-width: 500px){h1 {background-image: url(/img/gxoKLhL83R-1200.jpeg)}}
+        @media (min-width: 1000px){h1 {background-image: url(/img/gxoKLhL83R-1800.jpeg)}}        
+        
+    </style>
+    
 </header>
-
+    
     <main>
-<p>Not implemented yet.</p></main>
+        <nav class="main-nav">
+    <img src= "/assets/images/logo.svg" alt="logo image">
+    <ul role="list">
+        <li class="hide-on-mobile"><a href="/">Home</a></li>
+        <li class="hide-on-mobile"><a href="/about-us">About Us</a></li>
+        <li><a href="/menu">Menu</a></li>
+        <li class="hide-on-mobile"><a href="/order">Order</a></li>
+        <li class="hide-on-desktop hide-on-tablet">
+            <div class="dropdown-container">
+                <button class="dropdown-button">More ▼</button>
+                <ul role="list" class="dropdown-list">
+                    <li><a class="dropdown_item" href="/">Home</a></li>
+                    <li><a class="dropdown_item" href="/about-us">About Us</a></li>
+                    <li><a class="dropdown_item" href="/order">Order</a></li>
+                </ul>
+            </div>                                                    
+        </li>
+    </ul>
+    <script src="/assets/js/nav-bar.js"></script>
+</nav>
+        
+<p>Not implemented yet.</p>
+    </main>
     <footer>
     <section class="footer__opening-time">
         <h3>Opening Times</h3>
         
         <dl>
         
-            
-            <dt>Monday</dt>
-            <dd>
-            8:00 AM - 6:00 PM
-            </dd>
+            <div>
+                
+                <dt>Monday</dt>
+                <dd>
+                8:00 AM - 6:00 PM
+                </dd>
+            </div>
         
-            
-            <dt>Tuesday</dt>
-            <dd>
-            8:00 AM - 6:00 PM
-            </dd>
+            <div>
+                
+                <dt>Tuesday</dt>
+                <dd>
+                8:00 AM - 6:00 PM
+                </dd>
+            </div>
         
-            
-            <dt>Wednesday</dt>
-            <dd>
-            8:00 AM - 6:00 PM
-            </dd>
+            <div>
+                
+                <dt>Wednesday</dt>
+                <dd>
+                8:00 AM - 6:00 PM
+                </dd>
+            </div>
         
-            
-            <dt>Thursday</dt>
-            <dd>
-            8:00 AM - 6:00 PM
-            </dd>
+            <div>
+                
+                <dt>Thursday</dt>
+                <dd>
+                8:00 AM - 6:00 PM
+                </dd>
+            </div>
         
-            
-            <dt>Friday</dt>
-            <dd>
-            8:00 AM - 6:00 PM
-            </dd>
+            <div>
+                
+                <dt>Friday</dt>
+                <dd>
+                8:00 AM - 6:00 PM
+                </dd>
+            </div>
         
-            
-            <dt>Saturday</dt>
-            <dd>
-            12:00 AM - 6:00 PM
-            </dd>
+            <div>
+                
+                <dt>Saturday</dt>
+                <dd>
+                12:00 AM - 6:00 PM
+                </dd>
+            </div>
         
-            
-            <dt>Sunday</dt>
-            <dd>
-            12:00 AM - 6:00 PM
-            </dd>
+            <div>
+                
+                <dt>Sunday</dt>
+                <dd>
+                12:00 AM - 6:00 PM
+                </dd>
+            </div>
         
         </dl>
       
@@ -80,6 +119,7 @@
         </address>
     </section>
 </footer>
+    
 </body>
 
 </html>

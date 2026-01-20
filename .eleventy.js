@@ -31,6 +31,20 @@ export default function(eleventyConfig){
 		});
     
 	});
+    eleventyConfig.addShortcode("background", function(src, selector){
+        src = "." + src;
+        let options = {
+            widths: [600, 1200, 1800],
+            formats: ["jpeg"]
+        }
+        let metadata = Image.statsSync(src, options);
+        Image(src, options);
+        let result = `${selector} {background-image: url(${metadata.jpeg[0].url})}
+        @media (min-width: 500px){${selector} {background-image: url(${metadata.jpeg[1].url})}}
+        @media (min-width: 1000px){${selector} {background-image: url(${metadata.jpeg[2].url})}}        
+        `;
+        return result;
+    })
     eleventyConfig.addFilter("md", function(value){
         if(!value) return "";
         return md.render(value);

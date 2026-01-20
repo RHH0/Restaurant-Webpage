@@ -1,0 +1,29 @@
+body{
+    display: flex;
+    flex-flow: column;
+    gap: var(--sm-space);
+    max-width: 1500px;
+    margin-left: auto;
+    margin-right: auto;    
+}
+
+header, main, footer{
+    padding-left: var(--sm-space);
+    padding-right: var(--sm-space);
+   
+}
+
+header{
+    display: flex;
+    justify-content: space-between;    
+}
+
+header ul{
+    display: flex;
+    gap: var(--mid-space);
+}
+
+.hero{
+    display: flex;
+    
+}

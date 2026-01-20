@@ -1,10 +1,10 @@
-<article class="hero">
+<article class="section-padding hero">
     <div>
-        <div>{{sections.hero.content | md | safe}}</div>
-        <ul>
+        <div class="hero__content">{{sections.hero.content | md | safe}}</div>
+        <ul role="list">
             <li><a class="btn-primary" href="/menu">Menu</a></li>
             <li><a class="btn-primary" href="/order">Order Online</a></li>
         </ul>
     </div>
-    <img src="{{ sections.hero.image }}" alt="hero image">
+    {% image sections.hero.image, "hero image", "", "(max-width: 1024px) 70vw, 400px" %}
 </article>

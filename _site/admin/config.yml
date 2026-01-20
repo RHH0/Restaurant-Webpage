@@ -10,7 +10,7 @@ collections:
   - label: "Settings"
     name: global
     files:
-    - label: "Site Information"      
+    - label: "About this site"      
       name: site
       file: "src/_data/site.yml"
       fields: 
@@ -106,7 +106,7 @@ collections:
                 - {label: "Image Title", name: title, widget: string}
                 - {label: "Image", name: image, widget: image}
         - label: "Google Map"
-          name: google_map
+          name: find_us
           widget: object
           fields:
             - {label: "Google Map Iframe source", name: iframe_src, widget: string}

@@ -1,0 +1,8 @@
+body{
+    background-color: var(--primary-color);
+}
+
+header{
+    background-color: var(--secondary-light-color);
+    color: var(--dark-text-color);
+}

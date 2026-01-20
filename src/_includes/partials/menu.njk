@@ -1,22 +1,38 @@
-<section class="menu">
-    <h1>Our Menu</h1>
-    <div class="mobile-only">
-        {% for item in sections.menu.mobile_images %}
-            <h2>{{item.title}}</h2>
-            <figure class="menu__item">
-                 {% image item.image, item.title, "menu__img" %}
-                <figcaption>{{sections.menu.attributes}}</figcaption>
-            </figure>
-        {% endfor %}
-            
-    </div>
-    <div class="desktop-only">
-        {% for item in sections.menu.desktop_images %}
-            <h2>{{item.title}}</h2>
-            <figure class="menu__item">
-                {% image item.image, item.title, "menu__img" %}
-                <figcaption>{{sections.menu.attributes}}</figcaption>
-            </figure>
-        {% endfor %}
-    </div>
+<section class="section-padding menu">
+    <h2>Our Menu</h2>    
+    <div class="menu__image-container">
+        <div class="hide-on-desktop">
+            {% for item in sections.menu.mobile_images %}
+                <div id="{{item.title}}" class="menu__item" >
+                    <h3>{{item.title}}</h3>
+                    <figure>
+                        {% image item.image, item.title, "menu__img", "(max-width: 1024px) 100vw, 1000px"%}
+                        <figcaption>{{sections.menu.attributes}}</figcaption>
+                    </figure>
+                </div>
+            {% endfor %}
+                
+        </div>
+        <div class="hide-on-tablet hide-on-mobile">
+            {% for item in sections.menu.desktop_images %}
+                <div id="{{item.title}}" class="menu__item">
+                    <h3>{{item.title}}</h3>
+                    <figure>
+                        {% image item.image, item.title, "menu__img" %}
+                        <figcaption>{{sections.menu.attributes}}</figcaption>
+                    </figure>
+                </div>
+            {% endfor %}
+        </div>
+   </div>
+   <nav class="menu__side-panel">
+        <ul>
+            {% for item in sections.menu.mobile_images %}
+                <li id="{{item.title}}" class="hide-on-desktop"><a href="./#{{item.title}}">{{item.title}}</a></li>
+            {% endfor %}
+            {% for item in sections.menu.desktop_images %}
+                <li id="{{item.title}}" class="hide-on-tablet hide-on-mobile"><a href="./#{{item.title}}"> {{item.title}}</a></li>
+            {% endfor %}
+        </ul>
+    </nav>
 </section>

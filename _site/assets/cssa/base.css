@@ -1,0 +1,16 @@
+:root{
+    font-family: Inter, Roboto, "Open Sans", Arial, Helvetica, sans-serif;
+    --primary-color: #E2E2E2;
+    --secondary-dark-color: #0A2463;
+    --secondary-light-color: #247BA0;
+    --accent-color: #FB3640;
+    --light-text-color: white;
+    --dark-text-color: black;
+    
+    --sm-space: 1rem;
+    --mid-space: 3rem;
+    --lg-space: 5rem;
+}
+
+
+
