@@ -13,10 +13,13 @@ export default function(eleventyConfig){
     eleventyConfig.addPassthroughCopy("assets");
     eleventyConfig.addPassthroughCopy("admin");    
     eleventyConfig.addDataExtension("yml", contents => parse(contents));
-    eleventyConfig.addAsyncShortcode("image",  function (src, alt, className = "", sizes = "", widths = [300, 600, 900]) {
-		src = "." + src; // make path relative to root
-        return Image(src, {
+    eleventyConfig.addAsyncShortcode("image", async function (src, alt, className = "", sizes = "", widths = [300, 600, 900]) {
+		const __dirname = import.meta.dirname;
+        src = path.join(__dirname, src);
+        return await Image(src, {
 			widths,
+            outputDir: "./_site/img/", 
+            urlPath: "/img/",
 			formats: ["avif", "webp", "jpeg"],
 			returnType: "html",    // new in v6.0
 			htmlOptions: {         // new in v6.0
@@ -31,15 +34,17 @@ export default function(eleventyConfig){
 		});
     
 	});
-    eleventyConfig.addShortcode("background", function(src, selector){
+    eleventyConfig.addAsyncShortcode("background", async function(src, selector){
         const __dirname = import.meta.dirname;
         src = path.join(__dirname, src);
         let options = {
             widths: [600, 1200, 1800],
-            formats: ["jpeg"]
+            formats: ["jpeg"],
+            outputDir: "./_site/img/", 
+            urlPath: "/img/"
         }
         let metadata = Image.statsSync(src, options);
-        Image(src, options);
+        await Image(src, options);
         let result = `${selector} {background-image: url(${metadata.jpeg[0].url})}
         @media (min-width: 500px){${selector} {background-image: url(${metadata.jpeg[1].url})}}
         @media (min-width: 1000px){${selector} {background-image: url(${metadata.jpeg[2].url})}}        

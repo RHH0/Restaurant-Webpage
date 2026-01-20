@@ -109,14 +109,14 @@ collections:
           name: find_us
           widget: object
           fields:
-            - {label: "Google Map Iframe source", name: iframe_src, widget: string}
-        - label: "Menu"
-          name: menu
-          widget: object
-          media_folder: "assets/images/menu"
-          public_folder: "/assets/images/menu"
-          fields:
-            - {label: "The caption below an menu image (Can be)", name: attributes, widget: string}
+            - {label: "Google Map Iframe source", name: iframe_src, widget: string}        
+    - label: "menu"
+      name: menu
+      file: "src/_data/menu.yml"
+      media_folder: "assets/images/menu"
+      public_folder: "/assets/images/menu"
+      fields:
+            - {label: "The caption below the image (Can be empty)", name: attributes, widget: string}
             - label: "Desktop Menu Images"
               name: desktop_images
               widget: list

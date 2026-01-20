@@ -1,0 +1,23 @@
+attributes: Menu designed by Freepik (www.freepik.com)
+desktop_images:
+  - title: Food Menu
+    image: /assets/images/menu/food-menu.png
+  - title: Drinks Menu
+    image: /assets/images/menu/drinks-menu.png
+mobile_images:
+  - image: /assets/images/menu/starters.jpg
+    title: Starters
+  - image: /assets/images/menu/veggies.jpg
+    title: Veggies
+  - image: /assets/images/menu/to-share.jpg
+    title: To Share
+  - image: /assets/images/menu/main.jpg
+    title: Main
+  - image: /assets/images/menu/sides.jpg
+    title: Sides
+  - image: /assets/images/menu/desserts.jpg
+    title: Desserts
+  - image: /assets/images/menu/salads.jpg
+    title: Salads
+  - image: /assets/images/menu/drinks.jpg
+    title: Drinks
