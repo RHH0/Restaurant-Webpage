@@ -110,10 +110,10 @@ collections:
           widget: object
           fields:
             - {label: "Google Map Iframe source", name: iframe_src, widget: string}        
-    - label: "menu"
+    - label: "Menu"
       name: menu
       file: "src/_data/menu.yml"
-      media_folder: "assets/images/menu"
+      media_folder: "../../assets/images/menu"
       public_folder: "/assets/images/menu"
       fields:
             - {label: "The caption below the image (Can be empty)", name: attributes, widget: string}

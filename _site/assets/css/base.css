@@ -1,0 +1,60 @@
+:root{
+    font-family: Inter, Roboto, "Open Sans", Arial, Helvetica, sans-serif;
+    --primary-color: #3A868F;
+    --secondary-color: #1A2238;
+    --accent-color: #FF5F5D;
+    --light-color: white;
+    --dark-color: black;
+    
+    --sm-space: 0.5rem;
+    --mid-space: 1rem;
+    --x2mid-space: 2rem;
+    --lg-space: 5rem;
+}
+
+a{
+   color: inherit;
+   text-decoration: none;
+}
+
+h2, h3, h4, h5, h6{
+    margin: 0;
+    padding: var(--mid-space) 0;
+}
+
+h1{
+    margin: 0;
+    padding: var(--lg-space) 0;
+}
+
+img{
+    object-fit: cover;
+}
+
+figure {
+  margin: 0;              
+  overflow: hidden;   
+}
+
+.section-padding{
+    padding: var(--lg-space);
+}
+
+@media(max-width: 1000px) {
+    .section-padding{
+    padding: var(--x2mid-space);
+    
+}
+
+}
+
+@media(max-width: 500px) {
+    .section-padding{
+    padding: var(--mid-space);
+    
+}
+h1{
+    margin: 0;
+    padding: var(--mid-space) 0;
+}
+}
