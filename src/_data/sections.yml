@@ -29,6 +29,8 @@ menu:
       image: /assets/images/food-menu.png
     - title: Drinks Menu
       image: /assets/images/drinks-menu.png
+    - title: Testing
+      image: /assets/images/nathan-dumlao-ulpd2ucwzyk-unsplash.jpg
   mobile_images:
     - image: /assets/images/menu/starters.jpg
       title: Starters
