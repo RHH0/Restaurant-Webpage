@@ -4,6 +4,8 @@ desktop_images:
     image: /assets/images/menu/food-menu.png
   - title: Drinks Menu
     image: /assets/images/menu/drinks-menu.png
+  - image: /assets/images/menu/nathan-dumlao-ulpd2ucwzyk-unsplash.jpg
+    title: Testing
 mobile_images:
   - image: /assets/images/menu/starters.jpg
     title: Starters
