@@ -1,6 +1,6 @@
 body{
     margin: 0 auto;
-    max-width: 1024px;
+    max-width: 1500px;
 }
 
 footer{
@@ -86,7 +86,8 @@ nav.main-nav{
 .img-gallery__grid{
     display: flex;
     gap: var(--mid-space);
-    overflow: scroll;       
+    overflow: auto; 
+    justify-content: center;
 }
 
 .img-gallery__item{

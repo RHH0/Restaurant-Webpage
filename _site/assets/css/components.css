@@ -1,0 +1,50 @@
+.card{
+    padding: var(--mid-space);
+    border-radius: 20px;
+    box-shadow: 1px 1px 5px rgb(0, 0, 0) ;
+}
+
+.btn-primary{
+    border-radius: 20px;
+    box-shadow: 1px 3px 7px black ;
+    padding: var(--sm-space) var(--mid-space) ;
+    background-color: var(--accent-color);    
+}
+
+.dropdown-container{
+    position: relative;
+    padding: 0 var(--mid-space)
+}
+.dropdown-list{
+    padding: 0;
+    margin: 0;
+    position: absolute;
+    transform: translateY(10px);
+    width: max-content;
+    display: none;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 1px 1px 3px black;
+}
+.dropdown_item{
+    display: block;
+    padding: var(--mid-space);
+    border-bottom: solid lightgray 1px;
+    color: black;
+}
+
+.dropdown-list li:last-child .dropdown_item{
+    border-bottom: none;
+}
+
+
+.dropdown-button[aria-is-expanded="true"]{
+    display: inline-block;
+    background-color: #121827;
+    transform: translateY(1px);
+}
+
+.expand-button{
+    display: block;
+    margin: auto;
+}
