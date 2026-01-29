@@ -1,9 +1,10 @@
 hero:
   image: /assets/images/hero-image.svg
-  content: >
+  content: >-
     ## Fresh Flavors, Boldly Brewed.
 
-    Forget the boring stuff. We’re shaking up your routine with vibrant ingredients and unexpected pairings. Cold, bold, and made-to-order—find your new favorite flavor and start your day on a high note.
+
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent ut elementum sem. Duis maximus nec velit eu auctor. Quisque facilisis vehicula tellus, eget auctor ex commodo eu. Vivamus luctus odio at auctor placerat. Integer rutrum, orci sit amet pulvinar tristique, nisl ligula sagittis ex, vel tincidunt urna nunc non ligula. Morbi sed felis urna. Donec accumsan ligula in ultrices facilisis. Nullam feugiat sit amet arcu quis egestas. Suspendisse efficitur felis quis tempor condimentum. Pellentesque viverra ultricies maximus.
 about_us:
   image: /assets/images/introduction-image.jpg
   content: >
