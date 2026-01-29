@@ -1,3 +1,3 @@
-site_name: "Demo Website"
-logo_img : "/assets/images/logo.svg"
-heading_background: "/assets/images/heading-background.jpg"
+site_name: Demo Website
+logo_img: /assets/images/logoipsum-419.svg
+heading_background: /assets/images/heading-background.jpg
