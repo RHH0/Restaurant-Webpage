@@ -4,15 +4,23 @@ body{
 }
 
 footer{
+    padding: var(--mid-space);
+}
+
+footer > div{
     display: flex;
     justify-content: space-between;
     gap: var(--mid-space);
-    padding: var(--mid-space);
+    
 }
 
 .footer__opening-time div{
     display: grid;
     grid-template-columns: 100px 1fr;
+}
+
+.footer__copyright p{
+    margin: var(--sm-space);
 }
 
 nav{
@@ -153,6 +161,9 @@ nav.main-nav{
     display: block;
 }
 
+.menu__side-panel{
+    padding: var(--mid-space) 0;
+}
 
 .menu__side-panel a{
     display: block;
@@ -173,6 +184,8 @@ nav.main-nav{
 }
 
 
+
+
 @media (width < 1024px){
 
 .hero{
@@ -187,7 +200,7 @@ nav.main-nav{
     justify-self: center;
 }
 
-footer{
+footer > div{
         flex-direction: column;
     }
 

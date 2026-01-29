@@ -40,6 +40,12 @@ footer{
     background-color: var(--secondary-color);
     color: var(--light-color);
 }
+
+.footer__copyright p{
+    text-align: center;
+    font-size: smaller;
+    color: gray;
+}
 .hero, .introduction{
     background-color: var(--primary-color);
     color: var(--light-color);
@@ -87,14 +93,21 @@ nav button,
 }
 
 .menu__side-panel{
-    background-color: #fbdbff;
+    background-color: var(--accent-color);
     color: var(--dark-color);
     border-radius: 20px;
     box-shadow: 1px 1px 5px rgb(0, 0, 0) ;
 
 
 }
-
+.menu h3{
+    font-size: clamp(1.5rem, 4vw + 1rem, 2rem);
+}
 .menu figcaption{
     color: lightgray;
+}
+
+.menu .viewing{
+    background-color: darkred;
+    color: var(--light-color)
 }

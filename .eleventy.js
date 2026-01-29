@@ -50,11 +50,15 @@ export default function(eleventyConfig){
         @media (min-width: 1000px){${selector} {background-image: url(${metadata.jpeg[2].url})}}        
         `;
         return result;
-    })
+    });
+
+    eleventyConfig.addShortcode("year", function(){
+        return `${new Date().getFullYear()}`;
+    });
     eleventyConfig.addFilter("md", function(value){
         if(!value) return "";
         return md.render(value);
-    })
+    });
     eleventyConfig.addPlugin(RenderPlugin);
     eleventyConfig.addPassthroughCopy("img");
     return {

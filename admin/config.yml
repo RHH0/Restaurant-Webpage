@@ -19,6 +19,7 @@ collections:
     - label: "Opening Time and Contact"
       name: shop_info
       file: "src/_data/setting.yml"
+      collapse: true
       fields:
         - label: "Opening Time"
           name: opening_time
@@ -27,6 +28,8 @@ collections:
             - label: "Monday"
               name: monday
               widget: object
+              collapse: true
+              summary: "Monday (Open: {{is_open}}) {{open}} - {{close}}"
               fields:
                 - {label: "Is Open?", name: is_open, widget: boolean}
                 - {label: "From", name: open, widget: datetime, time_format: "h:mm A", date_format: false}
@@ -34,6 +37,8 @@ collections:
             - label: "Tuesday"
               name: tuesday
               widget: object
+              collapse: true
+              summary: "Tuesday (Open: {{is_open}}) {{open}} - {{close}}"
               fields:
                 - {label: "Is Open?", name: is_open, widget: boolean}
                 - {label: "From", name: open, widget: datetime, time_format: "h:mm A", date_format: false}
@@ -41,6 +46,8 @@ collections:
             - label: "Wednesday"
               name: wednesday
               widget: object
+              collapse: true
+              summary: "Wednesday (Open: {{is_open}}) {{open}} - {{close}}"
               fields:
                 - {label: "Is Open?", name: is_open, widget: boolean}
                 - {label: "From", name: open, widget: datetime, time_format: "h:mm A", date_format: false}
@@ -48,6 +55,8 @@ collections:
             - label: "Thursday"
               name: thursday
               widget: object
+              collapse: true
+              summary: "Thursday (Open: {{is_open}}) {{open}} - {{close}}"
               fields:
                 - {label: "Is Open?", name: is_open, widget: boolean}
                 - {label: "From", name: open, widget: datetime, time_format: "h:mm A", date_format: false}
@@ -55,6 +64,8 @@ collections:
             - label: "Friday"
               name: friday
               widget: object
+              collapse: true
+              summary: "Friday (Open: {{is_open}}) {{open}} - {{close}}"
               fields:
                 - {label: "Is Open?", name: is_open, widget: boolean}
                 - {label: "From", name: open, widget: datetime, time_format: "h:mm A", date_format: false}
@@ -62,6 +73,8 @@ collections:
             - label: "Saturday"
               name: saturday
               widget: object
+              collapse: true
+              summary: "Saturday (Open: {{is_open}}) {{open}} - {{close}}"
               fields:
                 - {label: "Is Open?", name: is_open, widget: boolean}
                 - {label: "From", name: open, widget: datetime, time_format: "h:mm A", date_format: false}
@@ -69,6 +82,8 @@ collections:
             - label: "Sunday"
               name: sunday
               widget: object
+              collapse: true
+              summary: "Sunday (Open: {{is_open}}) {{open}} - {{close}}"
               fields:
                 - {label: "Is Open?", name: is_open, widget: boolean}
                 - {label: "From", name: open, widget: datetime, time_format: "h:mm A", date_format: false}
@@ -76,6 +91,7 @@ collections:
         - label: "Contact"
           name: contact
           widget: object
+          collapse: true
           fields:
             - {label: "Phone", name: phone, widget: number}
             - {label: "Email", name: email, widget: string}
@@ -83,31 +99,37 @@ collections:
     - label: "Pages Images and Google Map"
       name: sections
       file: "src/_data/sections.yml"
+      collapse: true
       fields: 
         - label: "Hero (Welcome Section)"
           name: hero
           widget: object
+          collapse: true
           fields:
             - {label: "Hero Image", name: image, widget: image}
             - {label: "Hero Content", name: content, widget: markdown}
         - label: "About Us Section"
           name: about_us
           widget: object
+          collapse: true
           fields:
             - {label: "About Us Content", name: content, widget: markdown}
         - label: "image gallery"
           name: img_gallery
           widget: object
+          collapse: true
           fields:
             - label: "images"
               name: images
               widget: list
+              collapse: true
               fields:
                 - {label: "Image Title", name: title, widget: string}
                 - {label: "Image", name: image, widget: image}
         - label: "Google Map"
           name: find_us
           widget: object
+          collapse: true
           fields:
             - {label: "Google Map Iframe source", name: iframe_src, widget: string}        
     - label: "Menu"
@@ -116,16 +138,17 @@ collections:
       media_folder: "../../assets/images/menu"
       public_folder: "/assets/images/menu"
       fields:
-            - {label: "The caption below the image (Can be empty)", name: attributes, widget: string}
             - label: "Desktop Menu Images"
               name: desktop_images
               widget: list
+              collapse: true
               fields:
                 - {label: "Image Title", name: title, widget: string}
                 - {label: "Image", name: image, widget: image}
             - label: "Mobile Menu Images"
               name: mobile_images
               widget: list
+              collapse: true
               fields:
                 - {label: "Image Title", name: title, widget: string}
                 - {label: "Image", name: image, widget: image}
