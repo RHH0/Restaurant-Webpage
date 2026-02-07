@@ -87,11 +87,10 @@ nav.main-nav{
     display: flex;
     gap: var(--mid-space);
     overflow: auto; 
-    justify-content: center;
 }
 
 .img-gallery__item{
-    flex: 0 0 200px;
+    flex: 1 0 200px;
     margin: var(--mid-space);
 }
 
@@ -226,6 +225,7 @@ footer > div{
         flex-direction: column;
         max-height: var(--max-height, 600px);
         overflow: hidden;
+        
     }
 
     .img-gallery__item{
